@@ -1,0 +1,23 @@
+# Секреты и рабочие данные
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Данные бота
+data/
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+*.xlsx.tmp
+
+# Логи и бэкапы
+*.log
+backups/
